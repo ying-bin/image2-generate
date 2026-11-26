@@ -1,0 +1,6 @@
+/config.local.json
+__pycache__/
+.pytest_cache/
+*.py[cod]
+output/
+tests

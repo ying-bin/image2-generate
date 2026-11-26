@@ -1,0 +1,4 @@
+interface:
+  display_name: "Image2 Generate"
+  short_description: "Generate, batch, and edit images through your gateway"
+  default_prompt: "Use $image2-generate to create or edit an image through my configured gateway."
